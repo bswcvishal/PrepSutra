@@ -12,6 +12,10 @@ npm.cmd run dev
 
 Then open `http://localhost:4173`.
 
+## Railway deployment
+
+Railway detects the Node application automatically. The repository includes `railway.json`, which starts the server with `npm start` and health-checks `/`. Set a strong `AUTH_SECRET` in Railway before using the demo outside local development.
+
 ## Notes
 
 - Demo credentials: `demo@prepsutra.app` / `Password@123`.
