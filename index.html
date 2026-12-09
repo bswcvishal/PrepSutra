@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#155eef" />
+    <meta name="description" content="PrepSutra — a candidate-first preparation platform for Indian competitive exams." />
+    <title>PrepSutra | Prepare with clarity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="results.css" />
+    <link rel="stylesheet" href="custom.css" />
+  </head>
+  <body>
+    <div class="announcement"><span>New</span> SSC CHSL 2025 practice sets are now available <button data-action="scroll-catalog">Explore tests <b>→</b></button></div>
+    <header class="site-header" id="top">
+      <a href="#top" class="brand" aria-label="PrepSutra home"><span class="brand-mark">✓</span><span>Prep<span>Sutra</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#catalog">Exams</a><a href="#practice">Practice</a><a href="#planner">Study planner</a><a href="#why-us">Why PrepSutra</a>
+      </nav>
+      <div class="header-actions"><button class="icon-button" aria-label="Search exams" data-action="focus-search">⌕</button><button class="text-button" id="account-button" data-action="open-login">Log in</button><button class="primary-button small" id="account-cta" data-action="open-login">Start for free</button></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR PREP. YOUR PACE.</p>
+          <h1>Turn your goal into a <em>daily win.</em></h1>
+          <p class="hero-description">Mock tests, smart revision, and clear guidance for every stage of your government-exam journey.</p>
+          <div class="hero-actions"><button class="primary-button" data-action="scroll-catalog">Find your exam <span>→</span></button><button class="play-button" data-action="show-tour"><i>▶</i> See how it works</button></div>
+          <div class="trust-row"><div class="avatars"><span>AK</span><span>PM</span><span>RS</span><span>+</span></div><p><strong>2.4L+ aspirants</strong><br />build their momentum with PrepSutra</p></div>
+          <div class="hero-proof"><span><b>10,000+</b> questions</span><i></i><span><b>50+</b> exam paths</span><i></i><span><b>4.8/5</b> learner rating</span></div>
+        </div>
+        <div class="hero-panel" aria-label="Study progress preview">
+          <div class="floating-chip streak">🔥 <span><b>12 day streak</b><small>Keep it going!</small></span></div>
+          <div class="progress-card">
+            <div class="card-topline"><span class="soft-icon">◒</span><span class="dots">•••</span></div>
+            <p class="muted-label">YOUR WEEKLY PROGRESS</p>
+            <div class="hours"><b>14.5</b><span>/ 20 hrs</span></div>
+            <div class="progress-track"><span></span></div>
+            <div class="chart"><i style="height:32%"></i><i style="height:55%"></i><i style="height:43%"></i><i style="height:77%"></i><i class="today" style="height:100%"></i><i style="height:65%"></i><i style="height:28%"></i></div>
+            <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+          </div>
+          <div class="floating-chip score"><span class="medal">★</span><span><b>Top 8%</b><small>in SSC CHSL mock</small></span><strong>+32</strong></div>
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        </div>
+      </section>
+
+      <section class="exam-finder" id="catalog">
+        <div class="section-heading compact"><div><p class="eyebrow">FIND YOUR PATH</p><h2>What are you preparing for?</h2></div><button class="link-button" data-action="show-all">View all exams <span>→</span></button></div>
+        <div class="search-wrap"><span>⌕</span><input id="exam-search" type="search" placeholder="Search exams, e.g. SSC CGL, IBPS PO, UPSC..." autocomplete="off" /><kbd>⌘ K</kbd></div>
+        <div class="filter-row" id="filters"><button class="filter active" data-filter="All">All exams</button><button class="filter" data-filter="SSC">SSC</button><button class="filter" data-filter="Banking">Banking</button><button class="filter" data-filter="Railways">Railways</button><button class="filter" data-filter="UPSC">UPSC</button><button class="filter" data-filter="Defence">Defence</button><button class="filter" data-filter="Teaching">Teaching</button></div>
+        <div class="exam-grid" id="exam-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>No exams found. Try another search.</p>
+      </section>
+
+      <section class="practice-section" id="practice">
+        <div class="section-heading"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Built around your next best step.</h2></div><div class="progress-caption"><b id="weekly-progress">72%</b><span>weekly target</span></div></div>
+        <div class="focus-layout">
+          <article class="next-card"><div class="next-icon">▣</div><span class="pill blue">SSC CHSL</span><h3>Tier 1 Practice Set 1</h3><p>25 questions · 30 minutes · English, Reasoning, Quant &amp; GA</p><div class="card-divider"></div><div class="test-footer"><span><b>+2</b> / <i>−0.5</i> marks</span><button class="dark-button" data-action="start-test">Start practice <span>→</span></button></div></article>
+          <article class="insight-card"><div class="insight-head"><span class="soft-icon purple">✦</span><span class="pill lavender">SMART INSIGHT</span></div><h3>Make Quant your advantage</h3><p>Your accuracy improves when you practise <b>Percentages</b> first. A 15-minute drill is ready.</p><button class="link-button" data-action="show-plan">View today’s plan <span>→</span></button></article>
+          <article class="mini-card"><div class="mini-illustration">♟</div><span class="pill gold">DAILY CHALLENGE</span><h3>Reasoning in 5</h3><p>A quick win before you begin.</p><button class="round-arrow" data-action="daily-challenge" aria-label="Start daily challenge">→</button></article>
+        </div>
+      </section>
+
+      <section class="planner-section" id="planner">
+        <div class="planner-copy"><p class="eyebrow">A PLAN THAT ADAPTS</p><h2>Know exactly what<br />to do <em>next.</em></h2><p>PrepSutra turns your goals, exam date and practice data into a focused plan you can actually follow.</p><ul><li><span>✓</span>Daily targets that fit your available time</li><li><span>✓</span>Revision nudges before you forget</li><li><span>✓</span>Clear weak-area recommendations</li></ul><button class="primary-button" data-action="show-plan">Create my study plan <span>→</span></button></div>
+        <div class="plan-preview"><div class="planner-top"><div><p>MONDAY, 16 DEC</p><h3>Your study plan</h3></div><span class="calendar">▦</span></div><div class="plan-item done"><span>✓</span><div><b>English: Error spotting</b><small>20 min · Completed</small></div><em>✓</em></div><div class="plan-item"><span>2</span><div><b>Quant: Percentages</b><small>35 min · Up next</small></div><em>›</em></div><div class="plan-item"><span>3</span><div><b>SSC CHSL mini mock</b><small>15 min · Practice</small></div><em>›</em></div><div class="plan-progress"><div><span>2 of 3 tasks done</span><b>67%</b></div><i><em></em></i></div></div>
+      </section>
+
+      <section class="why-section" id="why-us"><div class="section-heading centered"><p class="eyebrow">LESS NOISE, MORE PROGRESS</p><h2>Everything you need to stay on track.</h2><p>One calm, focused space for serious preparation.</p></div><div class="feature-grid"><article><span class="feature-icon blue-icon">◌</span><h3>Exam-like practice</h3><p>Timed mocks that feel familiar when the big day arrives.</p></article><article><span class="feature-icon coral-icon">✦</span><h3>Learn from every attempt</h3><p>Understand what went wrong and know what to practise next.</p></article><article><span class="feature-icon purple-icon">♜</span><h3>Guidance that stays human</h3><p>Simple plans and clear explanations, without the overwhelm.</p></article></div></section>
+
+      <section class="cta-section"><div><p class="eyebrow">YOUR NEXT ATTEMPT STARTS HERE</p><h2>Ready to study with<br /><em>more clarity?</em></h2><p>Join thousands of aspirants building a calmer, more consistent prep routine.</p><button class="white-button" data-action="open-login">Start preparing for free <span>→</span></button></div><div class="cta-shape"><span>✓</span><i></i><b>★</b></div></section>
+    </main>
+    <footer><a href="#top" class="brand"><span class="brand-mark">✓</span><span>Prep<span>Sutra</span></span></a><p>Clarity for every attempt.</p><span>© 2026 PrepSutra</span></footer>
+
+    <div class="modal-backdrop" id="auth-modal" hidden><section class="auth-modal modal"><button class="modal-close" data-action="close-modal" aria-label="Close">×</button><span class="feature-icon blue-icon">✓</span><p class="eyebrow" id="auth-eyebrow">WELCOME TO PREPSUTRA</p><h2 id="auth-title">Sign in and start practising.</h2><p id="auth-copy">Save your tests, track results and unlock every practice exam.</p><form id="login-form"><label id="name-field">Name <input id="name-input" placeholder="Your name" maxlength="40" required /></label><label>Email <input id="email-input" type="email" placeholder="demo@prepsutra.app" required /></label><label>Password <input id="password-input" type="password" placeholder="Enter your password" minlength="8" required /></label><button class="primary-button" type="submit">Sign in <span>→</span></button></form><button class="auth-switch" id="auth-switch" type="button">New here? Create a free account</button><div class="demo-login"><b>Demo access</b><span>Email: demo@prepsutra.app</span><span>Password: Password@123</span><button type="button" data-action="use-demo">Use demo account</button></div><small>This demo stores accounts only in this browser. Use a production backend before collecting real learner data.</small></section></div>
+    <div class="modal-backdrop" id="tour-modal" hidden><section class="modal tour-modal"><button class="modal-close" data-action="close-modal" aria-label="Close">×</button><p class="eyebrow">THE PREPSUTRA METHOD</p><h2>One focused loop.</h2><div class="tour-steps"><span><b>1</b> Choose your exam</span><i>→</i><span><b>2</b> Practise under time</span><i>→</i><span><b>3</b> Learn and repeat</span></div><button class="primary-button" data-action="close-modal">Got it</button></section></div>
+    <div class="test-shell" id="test-shell" hidden><header class="test-header"><a class="brand" href="#top" data-action="exit-test"><span class="brand-mark">✓</span><span>Prep<span>Sutra</span></span></a><div class="test-title"><b>SSC CHSL Tier 1</b><span>Practice Set 1</span></div><div class="timer" id="timer">30:00</div><button class="submit-test" data-action="submit-test">Submit test</button></header><main class="test-main"><section class="question-area"><div class="question-meta"><span class="pill blue" id="question-section">English Language</span><span id="question-count">Question 1 of 10</span></div><h2 id="question-text"></h2><div id="options" class="options"></div><div class="question-nav"><button class="outline-button" data-action="previous-question">← Previous</button><button class="primary-button" data-action="next-question">Save &amp; next <span>→</span></button></div></section><aside class="test-sidebar"><div class="test-progress"><b>Question palette</b><span id="answered-count">0 / 10 answered</span></div><div class="palette" id="palette"></div><div class="palette-key"><span><i class="answered"></i> Answered</span><span><i></i> Not visited</span></div><button class="flag-button" data-action="flag-question">⚑ Mark for review</button></aside></main></div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+    <script src="app-auth.js"></script>
+  </body>
+</html>
