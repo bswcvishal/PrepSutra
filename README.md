@@ -16,6 +16,10 @@ Then open `http://localhost:4173`.
 
 Railway detects the Node application automatically. The repository includes `railway.json`, which starts the server with `npm start` and health-checks `/`. Set a strong `AUTH_SECRET` in Railway before using the demo outside local development.
 
+## Netlify deployment
+
+`netlify.toml` publishes the site as a static web demo. On Netlify, sign-in and new demo accounts work entirely in the visitor's browser, while test progress stays in that browser. The demo credentials remain `demo@prepsutra.app` / `Password@123`. Use the Node server or a database-backed API before treating online accounts as production accounts.
+
 ## Notes
 
 - Demo credentials: `demo@prepsutra.app` / `Password@123`.
